@@ -1,0 +1,16 @@
+SaaS & AI Platform – Sample Project
+
+This is a sample of the kind of full-stack SaaS and AI solutions I build for clients.
+
+Key Features
+
+- *User Authentication* (JWT / Firebase Auth)  
+- *Subscription Billing* (Stripe integration)  
+- *AI-Powered Chatbot* (OpenAI API)  
+- *Real-Time Analytics Dashboard* (Charts & KPIs)  
+- *Admin Panel* with role-based access  
+- *Tech Stack*: Node.js, React, Firebase, Python, MongoDB  
+
+About Me
+
+I'm a SaaS and AI solutions developer with 3+ years of experience building scalable products for startups and businesses.
